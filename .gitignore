@@ -1,0 +1,23 @@
+﻿# Archives
+*.zip
+
+# Claude Code
+.claude/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Node
+node_modules/
+
+# Secrets
+.env
+.env.*
+
+# Logs, OS and editor files
+*.log
+Thumbs.db
+.DS_Store
+.vscode/
